@@ -1,0 +1,15 @@
+layout giáo viên:
+1.trong phần bài giảng không bấm được nút tạo bài mới 
+2.Xu hướng học tập : không tích hợp realtime của giáo viên 
+3.giao nhiệm vụ là giao các bài thực giảng video hay pdf hay câu hỏi trắc nghiệm 
+4,nút cài đặt kế bên giao nhiệm vụ không bấm được 
+5. tôi chưa thêm bài giảng mà web hiện 2 bài giảng 
+chỗ đăng nhập:
+-khi nhấn đăng nhập  google rồi bấm email thì supabase kêu localhost đã từ chối kết nối. 
+-chỗ đăng nhập dành cho học sinh yêu cầu nêu tên trường nữa
+layout học sinh :
+1.Khám phá Kiến thức yêu cầu kết hợp thực khi giáo viên có đăng thì hiện với bạn để một cái chỗ không ai thây được
+2.yêu cầu mỗi trang khi đi vào đều có chỗ đi ra được chứ không có nút bị kẹt ở đó hoài sao
+3.chỗ thanh menu tôi nhớ có quiz bạn kêu tạo gì trong mega promp mà tôi không thấy 
+
+
